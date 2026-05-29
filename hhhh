@@ -1,0 +1,415 @@
+import React from "react";
+import {
+  Activity,
+  Brain,
+  Shield,
+  MapPin,
+  Stethoscope,
+  FileText,
+  CreditCard,
+  ArrowRight,
+  HeartPulse,
+} from "lucide-react";
+
+export default function IleraLandingPage() {
+  const features = [
+    {
+      icon: <Activity size={34} />,
+      title: "AI Symptom Checker",
+      desc: "Describe your symptoms and get instant AI-powered health insights.",
+    },
+    {
+      icon: <Brain size={34} />,
+      title: "Risk Assessment",
+      desc: "Smart AI detects risk levels and early warning signs quickly.",
+    },
+    {
+      icon: <MapPin size={34} />,
+      title: "Nearby Care",
+      desc: "Find hospitals, labs, and pharmacies around you instantly.",
+    },
+    {
+      icon: <Stethoscope size={34} />,
+      title: "Talk to a Doctor",
+      desc: "Connect with licensed doctors anytime, anywhere.",
+    },
+    {
+      icon: <FileText size={34} />,
+      title: "Digital Prescriptions",
+      desc: "Access your health records and prescriptions seamlessly.",
+    },
+    {
+      icon: <CreditCard size={34} />,
+      title: "Transparent Billing",
+      desc: "Know healthcare costs upfront with no hidden charges.",
+    },
+  ];
+
+  return (
+    <div className="bg-[#050014] text-white overflow-hidden min-h-screen">
+      {/* Background Glow */}
+      <div className="absolute top-0 left-0 w-[500px] h-[500px] bg-purple-700/30 blur-[180px]" />
+      <div className="absolute bottom-0 right-0 w-[500px] h-[500px] bg-fuchsia-700/20 blur-[180px]" />
+
+      {/* Navbar */}
+      <nav className="relative z-50 flex items-center justify-between px-8 lg:px-20 py-6">
+        <div className="flex items-center gap-3">
+          <div className="bg-gradient-to-r from-purple-500 to-fuchsia-500 p-2 rounded-xl shadow-lg shadow-purple-500/40">
+            <HeartPulse />
+          </div>
+
+          <div>
+            <h1 className="text-3xl font-bold tracking-wide">ILERA</h1>
+            <p className="text-sm text-gray-400">Smart Health Assistant</p>
+          </div>
+        </div>
+
+        <div className="hidden lg:flex items-center gap-10 text-gray-300">
+          <a href="#" className="hover:text-purple-400 transition">
+            Features
+          </a>
+          <a href="#" className="hover:text-purple-400 transition">
+            How It Works
+          </a>
+          <a href="#" className="hover:text-purple-400 transition">
+            Providers
+          </a>
+          <a href="#" className="hover:text-purple-400 transition">
+            About
+          </a>
+        </div>
+
+        <button className="px-6 py-3 rounded-2xl bg-gradient-to-r from-purple-600 to-fuchsia-600 hover:scale-105 transition-all duration-300 shadow-lg shadow-purple-700/40">
+          Get The App
+        </button>
+      </nav>
+
+      {/* Hero Section */}
+      <section className="relative z-10 px-8 lg:px-20 pt-10 pb-20">
+        <div className="grid lg:grid-cols-2 gap-20 items-center">
+          {/* Left */}
+          <div>
+            <div className="inline-flex items-center gap-2 border border-purple-500/40 bg-purple-500/10 px-5 py-2 rounded-full text-sm text-purple-300 mb-8 animate-pulse">
+              AI-POWERED • HUMAN-CENTERED • HEALTH-FIRST
+            </div>
+
+            <h1 className="text-5xl lg:text-7xl font-black leading-tight">
+              YOUR HEALTH,
+              <br />
+              OUR PRIORITY.
+              <br />
+              <span className="bg-gradient-to-r from-purple-400 to-fuchsia-500 bg-clip-text text-transparent">
+                ANYTIME,
+                <br />
+                ANYWHERE.
+              </span>
+            </h1>
+
+            <p className="text-gray-400 text-lg mt-8 leading-relaxed max-w-xl">
+              ILERA is your AI-powered health assistant that guides,
+              connects, and supports you to make smarter health decisions.
+            </p>
+
+            <div className="flex flex-wrap gap-5 mt-10">
+              <button className="px-8 py-4 rounded-2xl bg-gradient-to-r from-purple-600 to-fuchsia-600 hover:scale-105 transition duration-300 shadow-xl shadow-purple-700/30 flex items-center gap-2">
+                Talk To ILERA
+              </button>
+
+              <button className="px-8 py-4 rounded-2xl border border-purple-500/40 hover:bg-purple-500/10 transition duration-300 flex items-center gap-2">
+                Explore Features <ArrowRight size={18} />
+              </button>
+            </div>
+
+            {/* Store Buttons */}
+            <div className="flex gap-4 mt-10 flex-wrap">
+              <div className="bg-white/5 border border-white/10 rounded-xl px-5 py-3 hover:bg-white/10 transition cursor-pointer">
+                <p className="text-xs text-gray-400">Download on the</p>
+                <h3 className="font-semibold">App Store</h3>
+              </div>
+
+              <div className="bg-white/5 border border-white/10 rounded-xl px-5 py-3 hover:bg-white/10 transition cursor-pointer">
+                <p className="text-xs text-gray-400">GET IT ON</p>
+                <h3 className="font-semibold">Google Play</h3>
+              </div>
+            </div>
+          </div>
+
+          {/* Right Hero */}
+          <div className="relative flex justify-center">
+            {/* Floating Glow */}
+            <div className="absolute w-[450px] h-[450px] bg-purple-600/30 blur-[140px] rounded-full animate-pulse" />
+
+            {/* Phone Mockup */}
+            <div className="relative z-10 w-[320px] h-[650px] rounded-[50px] border border-purple-500/30 bg-gradient-to-b from-[#140029] to-[#090014] shadow-[0_0_80px_rgba(168,85,247,0.5)] overflow-hidden hover:-translate-y-3 transition duration-500">
+              {/* Screen */}
+              <div className="p-6 h-full flex flex-col">
+                <div className="flex justify-between items-center mb-8">
+                  <div>
+                    <h2 className="text-2xl font-bold">
+                      Hello, Mayor 👋
+                    </h2>
+                    <p className="text-gray-400 text-sm">
+                      How can I help today?
+                    </p>
+                  </div>
+
+                  <div className="w-10 h-10 rounded-full bg-purple-500/20 border border-purple-500/30" />
+                </div>
+
+                {/* Chat Bubble */}
+                <div className="self-end bg-gradient-to-r from-purple-600 to-fuchsia-600 px-5 py-3 rounded-2xl mb-5 shadow-lg">
+                  I have a headache
+                </div>
+
+                {/* AI Card */}
+                <div className="bg-white/5 border border-purple-500/20 rounded-3xl p-6 backdrop-blur-xl flex-1">
+                  <p className="text-gray-400 text-sm mb-4">
+                    Analyzing symptoms...
+                  </p>
+
+                  <div className="mb-5">
+                    <p className="text-sm text-gray-400">Risk Level</p>
+                    <h3 className="text-4xl font-bold text-green-400">
+                      Low
+                    </h3>
+                  </div>
+
+                  <div className="space-y-4 text-gray-300">
+                    <div>
+                      <p className="text-sm text-gray-500">
+                        Possible Cause
+                      </p>
+                      <p>Tension Headache</p>
+                    </div>
+
+                    <div>
+                      <p className="text-sm text-gray-500">
+                        Recommendation
+                      </p>
+                      <p>
+                        Rest, hydrate and monitor symptoms.
+                      </p>
+                    </div>
+                  </div>
+
+                  <button className="w-full mt-8 py-4 rounded-2xl bg-gradient-to-r from-purple-600 to-fuchsia-600 hover:scale-[1.02] transition">
+                    View Full Guidance
+                  </button>
+                </div>
+
+                {/* Bottom Nav */}
+                <div className="flex justify-between mt-6 text-sm text-gray-400">
+                  <span className="text-purple-400">Home</span>
+                  <span>History</span>
+                  <span>Care</span>
+                  <span>Profile</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Floating Cards */}
+            <div className="absolute left-0 top-24 hidden lg:block animate-bounce">
+              <div className="bg-white/5 backdrop-blur-xl border border-purple-500/20 rounded-3xl p-5 w-52 shadow-xl">
+                <div className="w-20 h-20 rounded-full bg-purple-500/20 mx-auto mb-4" />
+                <h3 className="font-semibold mb-2">
+                  AI Health Check
+                </h3>
+                <p className="text-sm text-gray-400">
+                  Get instant AI guidance.
+                </p>
+              </div>
+            </div>
+
+            <div className="absolute -right-10 top-20 hidden lg:block animate-float">
+              <div className="bg-white/5 backdrop-blur-xl border border-purple-500/20 rounded-3xl p-5 w-60 shadow-xl">
+                <h3 className="font-semibold mb-5">
+                  Nearby Care
+                </h3>
+
+                <div className="space-y-3 text-gray-300">
+                  <p>🏥 Hospitals</p>
+                  <p>💊 Pharmacies</p>
+                  <p>🧪 Labs</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Stats */}
+      <section className="relative z-10 px-8 lg:px-20 pb-20">
+        <div className="grid md:grid-cols-4 gap-6 bg-white/5 border border-purple-500/20 rounded-[40px] p-10 backdrop-blur-xl">
+          {[
+            {
+              title: "24/7",
+              subtitle: "Health Guidance",
+            },
+            {
+              title: "AI",
+              subtitle: "Powered Triage",
+            },
+            {
+              title: "Fast",
+              subtitle: "Access To Care",
+            },
+            {
+              title: "Secure",
+              subtitle: "Private & Protected",
+            },
+          ].map((item, index) => (
+            <div
+              key={index}
+              className="hover:scale-105 transition duration-300"
+            >
+              <h2 className="text-4xl font-bold text-purple-400 mb-2">
+                {item.title}
+              </h2>
+
+              <p className="text-gray-300">{item.subtitle}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* Features */}
+      <section className="relative z-10 px-8 lg:px-20 pb-28">
+        <div className="text-center mb-16">
+          <p className="text-purple-400 tracking-[0.3em] uppercase text-sm mb-4">
+            Everything You Need In One App
+          </p>
+
+          <h2 className="text-5xl font-bold">
+            Complete Healthcare.
+            <span className="text-purple-400"> Simplified.</span>
+          </h2>
+        </div>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          {features.map((feature, index) => (
+            <div
+              key={index}
+              className="group bg-white/5 border border-purple-500/20 rounded-[32px] p-8 backdrop-blur-xl hover:-translate-y-2 hover:border-purple-400/50 transition-all duration-300"
+            >
+              <div className="w-16 h-16 rounded-2xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-purple-400 mb-6 group-hover:scale-110 transition">
+                {feature.icon}
+              </div>
+
+              <h3 className="text-2xl font-semibold mb-4">
+                {feature.title}
+              </h3>
+
+              <p className="text-gray-400 leading-relaxed">
+                {feature.desc}
+              </p>
+
+              <button className="mt-6 flex items-center gap-2 text-purple-400 hover:gap-4 transition-all">
+                Learn More <ArrowRight size={18} />
+              </button>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="relative z-10 px-8 lg:px-20 pb-24">
+        <div className="bg-gradient-to-r from-purple-900/40 to-fuchsia-900/30 border border-purple-500/20 rounded-[40px] p-10 lg:p-16 flex flex-col lg:flex-row items-center justify-between gap-10 backdrop-blur-xl">
+          <div>
+            <h2 className="text-4xl font-bold mb-4">
+              Built For You.
+              <span className="text-purple-400">
+                {" "}
+                Designed For Everyone.
+              </span>
+            </h2>
+
+            <p className="text-gray-400 text-lg max-w-2xl">
+              From everyday health questions to urgent care,
+              ILERA is here for you and your family.
+            </p>
+          </div>
+
+          <button className="px-10 py-5 rounded-2xl bg-gradient-to-r from-purple-600 to-fuchsia-600 text-lg font-semibold hover:scale-105 transition shadow-xl shadow-purple-700/30">
+            Get ILERA Now
+          </button>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="relative z-10 px-8 lg:px-20 pb-10">
+        <div className="border-t border-white/10 pt-10 flex flex-col lg:flex-row justify-between gap-10">
+          <div>
+            <div className="flex items-center gap-3">
+              <div className="bg-gradient-to-r from-purple-500 to-fuchsia-500 p-2 rounded-xl">
+                <HeartPulse />
+              </div>
+
+              <div>
+                <h1 className="text-3xl font-bold">ILERA</h1>
+                <p className="text-sm text-gray-400">
+                  Smart Health Assistant
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-10 text-gray-400">
+            <div>
+              <h3 className="text-white font-semibold mb-4">
+                Product
+              </h3>
+              <ul className="space-y-3">
+                <li>Features</li>
+                <li>How It Works</li>
+                <li>Providers</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="text-white font-semibold mb-4">
+                Company
+              </h3>
+              <ul className="space-y-3">
+                <li>About Us</li>
+                <li>Careers</li>
+                <li>News</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="text-white font-semibold mb-4">
+                Support
+              </h3>
+              <ul className="space-y-3">
+                <li>Help Center</li>
+                <li>Contact Us</li>
+                <li>Privacy Policy</li>
+              </ul>
+            </div>
+
+            <div>
+              <h3 className="text-white font-semibold mb-4">
+                Follow Us
+              </h3>
+
+              <div className="flex gap-3">
+                {["F", "T", "I", "L"].map((item, index) => (
+                  <div
+                    key={index}
+                    className="w-10 h-10 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-purple-500/20 transition cursor-pointer"
+                  >
+                    {item}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p className="text-center text-gray-500 mt-10">
+          © 2026 ILERA. All rights reserved.
+        </p>
+      </footer>
+    </div>
+  );
+}
