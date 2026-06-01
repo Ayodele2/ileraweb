@@ -1,8 +1,8 @@
-import { useEffect, useRef, useState, RefObject } from 'react'
+import { useEffect, useRef, useState, type RefObject } from 'react'
 import { STATS } from '../utils/constants'
 import { layout, text, btn, badge, glow } from '../utils/styles'
 
-const useInView = (threshold = 0.15): [RefObject<HTMLDivElement>, boolean] => {
+const useInView = (threshold = 0.15): [RefObject<HTMLDivElement | null>, boolean] => {
   const ref = useRef<HTMLDivElement>(null)
   const [inView, setInView] = useState<boolean>(false)
   useEffect(() => {

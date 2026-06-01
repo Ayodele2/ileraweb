@@ -41,7 +41,7 @@ export interface Social {
 
 // ── Navbar ──────────────────────────────────
 export const NAV_LINKS: NavLink[] = [
-  { label: 'Features',      href: '#features' },
+  { label: 'Features',      href: '/Features.tsx' },
   { label: 'How It Works',  href: '#how-it-works' },
   { label: 'Why ILERA',     href: '#why-ilera' },
   { label: 'For Providers', href: '#providers' },
@@ -71,7 +71,7 @@ export const TEAM: TeamMember[] = [
   { name: 'Dr. Titi Emmanuel',  role: 'Chief Medical Officer',   bio: 'Board-certified physician with 12 years in digital health and AI-assisted diagnostics.',              avatar: 'mayor.png', twitter: '#', linkedin: '#' },
   { name: 'Akinteye Mayowa',   role: 'CEO & Co-Founder',        bio: 'Serial healthtech entrepreneur passionate about making quality healthcare accessible to all.',         avatar: 'mayor.png', twitter: '#', linkedin: '#' },
   { name: 'Bendict Ogar',     role: 'Head of AI & Engineering',bio: "ML researcher and engineer building the intelligence layer that powers ILERA's symptom engine.",       avatar: 'ben.png', twitter: '#', linkedin: '#' },
-  { name: 'Akinteeye Dunnie',    role: 'Head of Design',          bio: 'UX designer focused on creating health experiences that feel human, calm, and trustworthy.',           avatar: 'mayor.PNG', twitter: '#', linkedin: '#' },
+  { name: 'Akinteeye Dunnie',    role: 'Head of Design',          bio: 'UX designer focused on creating health experiences that feel human, calm, and trustworthy.',           avatar: 'mayor.png', twitter: '#', linkedin: '#' },
 ]
 
 // ── Footer ────────────────────────────────────
